@@ -1,0 +1,13 @@
+{
+    "title": "Hizelus",
+    "subtitle": "Eine einfache und sichere Anwendung zum Erstellen von Passwort-Managers",
+    "password": "Passwort",
+    "homePage journey": {
+        "title": "Willkommen bei Hizelus",
+        "subtitle": "Einführung",
+        "description": "Hizelus ist eine einfache und sichere Anwendung zum Erstellen von Passwort-Managers. Mit Hilfe von Hizelus können Sie sichere Passwörter für Ihre Anwendungen und Websites erstellen und speichern. Diese Passwörter können dann verwendet werden, um sich auf Ihren Geräten zu authentifizieren und Ihre Anwendungen zu verwenden.",
+        "start": "Los geht's"
+    },
+    "createPassword journey": {
+    }
+}
